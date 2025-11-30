@@ -1,0 +1,32 @@
+[
+  {
+    "isbn": "9780140449136",
+    "title": "The Odyssey",
+    "author": "Homer",
+    "review": []
+  },
+  {
+    "isbn": "9780140445367",
+    "title": "The Iliad",
+    "author": "Homer",
+    "review": []
+  },
+  {
+    "isbn": "9780486415871",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "review": []
+  },
+  {
+    "isbn": "9780141439518",
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "review": []
+  },
+  {
+    "isbn": "9780486277869",
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "review": []
+  }
+]
